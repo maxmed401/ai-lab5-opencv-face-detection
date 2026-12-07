@@ -150,6 +150,10 @@ python face_detection.py --save-gray
 - `results/gray.jpg` — grayscale-версія після `equalizeHist`;
 - `results/detection_log.txt` — параметри, кількість і всі координати.
 
+Покликання для ознайомлення та завантаження програми (репозиторій):
+
+https://github.com/maxmed401/ai-lab5-opencv-face-detection
+
 ## Висновок
 
 У ході роботи розроблено програму на Python з використанням OpenCV, яка
